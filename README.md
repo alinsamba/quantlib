@@ -27,7 +27,7 @@
 
 <br/>
 
-[📦 Download Installer](#-download--install) · [🚀 Getting Started](#-getting-started) · [✨ Features](#-features) · [🔐 Security](#-security--encryption-architecture) · [🛠️ Tech Stack](#%EF%B8%8F-tech-stack)
+[📦 Download Installer](#-download--install) · [🚀 Getting Started](#-getting-started) · [✨ Features](#-features) · [🔐 Security](#-security--encryption-architecture) · [🛠️ Tech Stack](#%EF%B8%8F-tech-stack) · [📝 Changelog](CHANGELOG.md)
 
 </div>
 
@@ -35,7 +35,7 @@
 
 ## 📦 Download & Install
 
-The latest pre-built installers are published on the [**GitHub Releases**](https://github.com/alinsamba/quantlib/releases) page. Pick the installer for your platform:
+The latest pre-built installers are published on the [**GitHub Releases**](https://github.com/alinsamba/quantlib/releases) page. See the [Changelog](CHANGELOG.md) for version history and release notes. Pick the installer for your platform:
 
 | Platform | Installer | Notes |
 | :--- | :--- | :--- |
@@ -173,6 +173,7 @@ quantlib/
 ├── docs/
 │   └── screenshot.png       # App screenshot (Circulation Desk)
 ├── public/                  # Static assets & icons
+├── CHANGELOG.md             # Version history & release notes
 ├── package.json             # Node manifest & scripts (v2.0.0)
 └── LICENSE                  # MIT License
 ```
